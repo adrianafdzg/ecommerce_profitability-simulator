@@ -133,7 +133,7 @@ This allows evaluation of how sensitive profitability is to changes in performan
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](./dashboard_preview.png).png)
 
 ---
 
